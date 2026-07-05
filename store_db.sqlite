@@ -1,0 +1,10 @@
+CREATE TABLE daily_revenue (
+    date TEXT PRIMARY KEY,
+    revenue INTEGER
+);
+
+CREATE TABLE sales (
+    date TEXT,
+    product_name TEXT,
+    quantity INTEGER
+);

@@ -1,0 +1,11 @@
+language: "en"
+pipeline:
+  - name: "WhitespaceTokenizer"
+  - name: "CountVectorsFeaturizer"
+  - name: "DIETClassifier"
+  - name: "ResponseSelector"
+  - name: "EntitySynonymMapper"
+
+policies:
+  - name: "MemoizationPolicy"
+  - name: "RulePolicy"

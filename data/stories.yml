@@ -1,0 +1,15 @@
+version: "3.1"
+
+stories:
+  - story: ask about revenue
+    steps:
+      - intent: ask_revenue
+      - action: action_retrieve_revenue
+  - story: ask about inventory sold
+    steps:
+      - intent: ask_inventory_sold
+      - action: action_retrieve_inventory_sold
+  - story: ask about best selling product
+    steps:
+      - intent: ask_best_selling_product
+      - action: action_retrieve_best_selling_product

@@ -1,0 +1,17 @@
+version: "3.1"
+nlu:
+  - intent: ask_revenue
+    examples: |
+      - What was the store's revenue yesterday?
+      - How much money did we make yesterday?
+      - Show me yesterday's revenue
+  - intent: ask_inventory_sold
+    examples: |
+      - How many items have we sold this month?
+      - Show this month's sales volume
+      - What is the number of products sold this month?
+  - intent: ask_best_selling_product
+    examples: |
+      - Which product is selling the most?
+      - What is our best-selling product?
+      - Show the top product by quantity

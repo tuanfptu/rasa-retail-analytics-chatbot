@@ -1,0 +1,8 @@
+version: "3.1"
+intents: [ask_revenue, ask_inventory_sold, ask_best_selling_product]
+responses:
+  utter_revenue:
+    - text: "Yesterday's revenue was {revenue}."
+  utter_inventory_sold:
+    - text: "The store sold {sold_items} products this month."
+actions: [action_retrieve_revenue, action_retrieve_inventory_sold, action_retrieve_best_selling_product]
